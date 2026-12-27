@@ -42,7 +42,7 @@ jobs:
         run: |
           mvn clean install -Prelease
       - name: Push to docker.io
-        uses: mr-smithers-excellent/docker-build-push@v6
+        uses: mr-smithers-excellent/docker-build-push@v7
         with:
           image: tracehub/code-review-action
           tags: ${{ github.ref_name }}, latest
